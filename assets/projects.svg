@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 388" width="900" height="388" role="img" aria-label="Proyectos destacados de David Martínez (ThDavis03): PWA-Recomendaciones, Gen412, Panel TICO y Web Integral">
+  <defs>
+    <style>
+      .ui-font {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono-font {
+        font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .bar-glow {
+        animation: barGlow 3.8s ease-in-out infinite;
+      }
+      .bar-glow-delay {
+        animation: barGlow 3.8s ease-in-out 1.9s infinite;
+      }
+      .dot-pulse {
+        animation: dotPulse 2.8s ease-in-out infinite;
+      }
+      .dot-pulse-delay {
+        animation: dotPulse 2.8s ease-in-out 1.4s infinite;
+      }
+      @keyframes barGlow {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#FF8CDE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0.05" />
+    </linearGradient>
+
+    <radialGradient id="proj-glow" cx="12%" cy="10%" r="80%">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="clip-p1"><rect x="2" y="2" width="440" height="184" rx="14" /></clipPath>
+    <clipPath id="clip-p2"><rect x="458" y="2" width="440" height="184" rx="14" /></clipPath>
+    <clipPath id="clip-p3"><rect x="2" y="202" width="440" height="184" rx="14" /></clipPath>
+    <clipPath id="clip-p4"><rect x="458" y="202" width="440" height="184" rx="14" /></clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="388" fill="#0D1117" />
+
+  <!-- ==================== 01: PWA-Recomendaciones ==================== -->
+  <g transform="translate(2, 2)">
+    <g clip-path="url(#clip-p1)" transform="translate(-2, -2)">
+      <rect x="2" y="2" width="440" height="184" rx="14" fill="#161B22" />
+      <rect x="2" y="2" width="440" height="184" rx="14" fill="url(#proj-glow)" />
+      <rect x="2" y="2" width="440" height="3" fill="url(#accent-line)" class="bar-glow" />
+    </g>
+    <rect x="0" y="0" width="440" height="184" rx="14" fill="none" stroke="#2B1826" stroke-width="1.5" />
+    <rect x="1.5" y="1.5" width="437" height="181" rx="13" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.6" />
+
+    <text x="24" y="30" class="mono-font" font-size="11" fill="#8B949E">ThDavis03/PWA-Recomendaciones</text>
+    <text x="400" y="30" text-anchor="end" class="mono-font" font-size="11" font-weight="700" fill="#FF8CDE">01</text>
+    <circle cx="412" cy="26" r="3" fill="#FF8CDE" class="dot-pulse" />
+
+    <text x="24" y="58" class="ui-font" font-size="17.5" font-weight="700" fill="#F0F6FC">PWA-Recomendaciones</text>
+    <text x="24" y="84" class="ui-font" font-size="12.5" fill="#8B949E">Aplicación Web Progresiva de recetas y recomendaciones</text>
+    <text x="24" y="103" class="ui-font" font-size="12.5" fill="#8B949E">con Angular, Service Workers y soporte instalable offline.</text>
+
+    <rect x="24" y="124" width="392" height="1" fill="#2B1826" />
+
+    <rect x="24" y="140" width="68" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="58" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Angular</text>
+
+    <rect x="100" y="140" width="88" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="144" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">TypeScript</text>
+
+    <rect x="196" y="140" width="46" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="219" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">PWA</text>
+
+    <text x="416" y="156" text-anchor="end" class="mono-font" font-size="10.5">
+      <tspan fill="#8B949E">Ver repositorio </tspan><tspan fill="#FF8CDE">↗</tspan>
+    </text>
+  </g>
+
+  <!-- ==================== 02: Gen412 ==================== -->
+  <g transform="translate(458, 2)">
+    <g clip-path="url(#clip-p2)" transform="translate(-458, -2)">
+      <rect x="458" y="2" width="440" height="184" rx="14" fill="#161B22" />
+      <rect x="458" y="2" width="440" height="184" rx="14" fill="url(#proj-glow)" />
+      <rect x="458" y="2" width="440" height="3" fill="url(#accent-line)" class="bar-glow-delay" />
+    </g>
+    <rect x="0" y="0" width="440" height="184" rx="14" fill="none" stroke="#2B1826" stroke-width="1.5" />
+    <rect x="1.5" y="1.5" width="437" height="181" rx="13" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.6" />
+
+    <text x="24" y="30" class="mono-font" font-size="11" fill="#8B949E">ThDavis03/Gen412</text>
+    <text x="400" y="30" text-anchor="end" class="mono-font" font-size="11" font-weight="700" fill="#FF8CDE">02</text>
+    <circle cx="412" cy="26" r="3" fill="#FF8CDE" class="dot-pulse-delay" />
+
+    <text x="24" y="58" class="ui-font" font-size="17.5" font-weight="700" fill="#F0F6FC">Gen412</text>
+    <text x="24" y="84" class="ui-font" font-size="12.5" fill="#8B949E">Plataforma Full-Stack de trivia en tiempo real estilo</text>
+    <text x="24" y="103" class="ui-font" font-size="12.5" fill="#8B949E">Kahoot con salas concurrentes, Socket.io y tests de carga.</text>
+
+    <rect x="24" y="124" width="392" height="1" fill="#2B1826" />
+
+    <rect x="24" y="140" width="68" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="58" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Node.js</text>
+
+    <rect x="100" y="140" width="68" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="134" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Express</text>
+
+    <rect x="176" y="140" width="82" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="217" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Socket.io</text>
+
+    <text x="416" y="156" text-anchor="end" class="mono-font" font-size="10.5">
+      <tspan fill="#8B949E">Ver repositorio </tspan><tspan fill="#FF8CDE">↗</tspan>
+    </text>
+  </g>
+
+  <!-- ==================== 03: Panel TICO ==================== -->
+  <g transform="translate(2, 202)">
+    <g clip-path="url(#clip-p3)" transform="translate(-2, -202)">
+      <rect x="2" y="202" width="440" height="184" rx="14" fill="#161B22" />
+      <rect x="2" y="202" width="440" height="184" rx="14" fill="url(#proj-glow)" />
+      <rect x="2" y="202" width="440" height="3" fill="url(#accent-line)" class="bar-glow-delay" />
+    </g>
+    <rect x="0" y="0" width="440" height="184" rx="14" fill="none" stroke="#2B1826" stroke-width="1.5" />
+    <rect x="1.5" y="1.5" width="437" height="181" rx="13" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.6" />
+
+    <text x="24" y="30" class="mono-font" font-size="11" fill="#8B949E">jrvrr/panel_tico</text>
+    <text x="400" y="30" text-anchor="end" class="mono-font" font-size="11" font-weight="700" fill="#FF8CDE">03</text>
+    <circle cx="412" cy="26" r="3" fill="#FF8CDE" class="dot-pulse-delay" />
+
+    <text x="24" y="58" class="ui-font" font-size="17.5" font-weight="700" fill="#F0F6FC">Panel TICO</text>
+    <text x="24" y="84" class="ui-font" font-size="12.5" fill="#8B949E">Panel administrativo moderno para gestión de pacientes,</text>
+    <text x="24" y="103" class="ui-font" font-size="12.5" fill="#8B949E">especialistas, métricas y notificaciones en tiempo real.</text>
+
+    <rect x="24" y="124" width="392" height="1" fill="#2B1826" />
+
+    <rect x="24" y="140" width="56" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="52" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">React</text>
+
+    <rect x="88" y="140" width="48" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="112" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Vite</text>
+
+    <rect x="144" y="140" width="74" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="181" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Tailwind</text>
+
+    <text x="416" y="156" text-anchor="end" class="mono-font" font-size="10.5">
+      <tspan fill="#8B949E">Ver repositorio </tspan><tspan fill="#FF8CDE">↗</tspan>
+    </text>
+  </g>
+
+  <!-- ==================== 04: Web Integral ==================== -->
+  <g transform="translate(458, 202)">
+    <g clip-path="url(#clip-p4)" transform="translate(-458, -202)">
+      <rect x="458" y="202" width="440" height="184" rx="14" fill="#161B22" />
+      <rect x="458" y="202" width="440" height="184" rx="14" fill="url(#proj-glow)" />
+      <rect x="458" y="202" width="440" height="3" fill="url(#accent-line)" class="bar-glow" />
+    </g>
+    <rect x="0" y="0" width="440" height="184" rx="14" fill="none" stroke="#2B1826" stroke-width="1.5" />
+    <rect x="1.5" y="1.5" width="437" height="181" rx="13" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.6" />
+
+    <text x="24" y="30" class="mono-font" font-size="11" fill="#8B949E">ElianMC3/Web-Integral</text>
+    <text x="400" y="30" text-anchor="end" class="mono-font" font-size="11" font-weight="700" fill="#FF8CDE">04</text>
+    <circle cx="412" cy="26" r="3" fill="#FF8CDE" class="dot-pulse" />
+
+    <text x="24" y="58" class="ui-font" font-size="17.5" font-weight="700" fill="#F0F6FC">Web Integral</text>
+    <text x="24" y="84" class="ui-font" font-size="12.5" fill="#8B949E">Proyecto colaborativo de desarrollo web integral enfocado</text>
+    <text x="24" y="103" class="ui-font" font-size="12.5" fill="#8B949E">en arquitectura modular, metodologías ágiles y TypeScript.</text>
+
+    <rect x="24" y="124" width="392" height="1" fill="#2B1826" />
+
+    <rect x="24" y="140" width="88" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="68" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">TypeScript</text>
+
+    <rect x="120" y="140" width="88" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="164" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">JavaScript</text>
+
+    <rect x="216" y="140" width="46" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+    <text x="239" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Web</text>
+
+    <text x="416" y="156" text-anchor="end" class="mono-font" font-size="10.5">
+      <tspan fill="#8B949E">Ver repositorio </tspan><tspan fill="#FF8CDE">↗</tspan>
+    </text>
+  </g>
+</svg>

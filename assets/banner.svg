@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="David Martínez (ThDavis03) — Ingeniería en Desarrollo y Gestión de Software | Full-Stack, Sistemas, Redes &amp; Game Dev">
+  <defs>
+    <style>
+      .ui-font {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono-font {
+        font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .pulse-main {
+        stroke-dasharray: 220 780;
+        animation: pulseFlow 7s linear infinite;
+      }
+      .pulse-secondary {
+        stroke-dasharray: 160 840;
+        animation: pulseFlowReverse 10s linear infinite;
+      }
+      .node-pulse {
+        animation: nodePulse 3.2s ease-in-out infinite;
+      }
+      .node-pulse-delay {
+        animation: nodePulse 3.2s ease-in-out 1.6s infinite;
+      }
+      .status-dot {
+        animation: statusBlink 2.6s ease-in-out infinite;
+      }
+      @keyframes pulseFlow {
+        from { stroke-dashoffset: 1000; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulseFlowReverse {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 1000; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.28; transform: scale(1); }
+        50% { opacity: 0.95; transform: scale(1.18); }
+      }
+      @keyframes statusBlink {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+
+    <clipPath id="banner-clip">
+      <rect x="1" y="1" width="898" height="248" rx="16" />
+    </clipPath>
+
+    <pattern id="cyber-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#2B1826" stroke-width="1" stroke-opacity="0.65" />
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect x="0" y="0" width="900" height="250" fill="url(#grid-fade)" />
+    </mask>
+
+    <radialGradient id="center-halo" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#FF8CDE" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="divider-grad" x1="310" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF8CDE" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="neon-glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="898" height="248" rx="16" fill="#0D1117" stroke="#2B1826" stroke-width="1.5" />
+
+  <!-- Masked grid, subtle halo, and animated pulse waves -->
+  <g clip-path="url(#banner-clip)">
+    <rect x="0" y="0" width="900" height="250" fill="url(#cyber-grid)" mask="url(#grid-mask)" />
+    <rect x="0" y="0" width="900" height="250" fill="url(#center-halo)" />
+
+    <!-- Subtle track lines underneath animated pulses -->
+    <path d="M -20 62 C 160 28, 300 84, 460 54 C 620 24, 760 78, 920 48"
+          fill="none" stroke="#FF8CDE" stroke-opacity="0.08" stroke-width="1" />
+    <path d="M -20 198 C 145 162, 295 224, 450 188 C 605 152, 755 216, 920 182"
+          fill="none" stroke="#FF8CDE" stroke-opacity="0.12" stroke-width="1.2" />
+
+    <!-- Animated harmonic secondary wave (upper) -->
+    <path class="pulse-secondary" pathLength="1000"
+          d="M -20 62 C 160 28, 300 84, 460 54 C 620 24, 760 78, 920 48"
+          fill="none" stroke="#FF8CDE" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round" />
+
+    <!-- Animated primary pulse wave (lower) -->
+    <path class="pulse-main" pathLength="1000" filter="url(#neon-glow)"
+          d="M -20 198 C 145 162, 295 224, 450 188 C 605 152, 755 216, 920 182"
+          fill="none" stroke="#FF8CDE" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Subtle pulsing signal nodes -->
+    <circle cx="152" cy="186" r="2.6" fill="#FF8CDE" class="node-pulse" style="transform-origin: 152px 186px;" />
+    <circle cx="450" cy="188" r="2.6" fill="#FF8CDE" class="node-pulse-delay" style="transform-origin: 450px 188px;" />
+    <circle cx="748" cy="193" r="2.6" fill="#FF8CDE" class="node-pulse" style="transform-origin: 748px 193px;" />
+    <circle cx="292" cy="60" r="2" fill="#FF8CDE" class="node-pulse-delay" style="transform-origin: 292px 60px;" />
+    <circle cx="628" cy="48" r="2" fill="#FF8CDE" class="node-pulse" style="transform-origin: 628px 48px;" />
+  </g>
+
+  <!-- Subtle inner border highlight -->
+  <rect x="2.5" y="2.5" width="895" height="245" rx="15" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.75" />
+
+  <!-- Corner geometric micro-marks -->
+  <g stroke="#FF8CDE" stroke-opacity="0.40" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M 14 26 L 14 14 L 26 14" />
+    <path d="M 874 14 L 886 14 L 886 26" />
+    <path d="M 14 224 L 14 236 L 26 236" />
+    <path d="M 874 236 L 886 236 L 886 224" />
+  </g>
+
+  <!-- Minimalist top bar -->
+  <circle cx="32" cy="30" r="3.5" fill="#FF8CDE" class="status-dot" />
+  <circle cx="32" cy="30" r="6.5" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+  <text x="45" y="34" class="mono-font" font-size="11" fill="#8B949E" letter-spacing="0.8">SYS.ONLINE // UTCV · SOFTWARE ENGINEERING</text>
+  <text x="870" y="34" text-anchor="end" class="mono-font" font-size="11" fill="#8B949E" opacity="0.75" letter-spacing="0.6">[ THDAVIS03 :: CYBER_MINIMAL ]</text>
+
+  <!-- Main centered typographic block -->
+  <text x="450" y="112" text-anchor="middle" class="ui-font" font-size="36" font-weight="700" letter-spacing="-0.4">
+    <tspan fill="#F0F6FC">David Martínez </tspan><tspan fill="#FF8CDE">(ThDavis03)</tspan>
+  </text>
+
+  <!-- Centered neon divider -->
+  <rect x="310" y="131" width="280" height="1.5" rx="0.75" fill="url(#divider-grad)" />
+
+  <!-- Subtitle -->
+  <text x="450" y="162" text-anchor="middle" class="ui-font" font-size="13.5" font-weight="500">
+    <tspan fill="#F0F6FC" fill-opacity="0.92">Ingeniería en Desarrollo y Gestión de Software</tspan><tspan fill="#FF8CDE">  |  </tspan><tspan fill="#8B949E">Full-Stack, Sistemas, Redes &amp; Game Dev</tspan>
+  </text>
+
+  <!-- Bottom micro-tags -->
+  <text x="450" y="218" text-anchor="middle" class="mono-font" font-size="11" letter-spacing="1.4">
+    <tspan fill="#8B949E">FULL-STACK</tspan>
+    <tspan fill="#FF8CDE">  ·  </tspan>
+    <tspan fill="#8B949E">SISTEMAS &amp; IT</tspan>
+    <tspan fill="#FF8CDE">  ·  </tspan>
+    <tspan fill="#8B949E">REDES</tspan>
+    <tspan fill="#FF8CDE">  ·  </tspan>
+    <tspan fill="#8B949E">UNITY 3D</tspan>
+  </text>
+</svg>

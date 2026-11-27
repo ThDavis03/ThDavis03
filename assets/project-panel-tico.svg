@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="Panel TICO — Panel administrativo en React, Vite y Tailwind">
+  <defs>
+    <style>
+      .ui-font {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono-font {
+        font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .bar-glow { animation: barGlow 3.8s ease-in-out 1.9s infinite; }
+      .dot-pulse { animation: dotPulse 2.8s ease-in-out 1.4s infinite; }
+      @keyframes barGlow { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#FF8CDE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0.05" />
+    </linearGradient>
+    <radialGradient id="proj-glow" cx="12%" cy="10%" r="80%">
+      <stop offset="0%" stop-color="#FF8CDE" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#FF8CDE" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-card"><rect x="1" y="1" width="438" height="182" rx="14" /></clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="440" height="184" rx="14" fill="#0D1117" />
+  <g clip-path="url(#clip-card)">
+    <rect x="1" y="1" width="438" height="182" rx="14" fill="#161B22" />
+    <rect x="1" y="1" width="438" height="182" rx="14" fill="url(#proj-glow)" />
+    <rect x="1" y="1" width="438" height="3" fill="url(#accent-line)" class="bar-glow" />
+  </g>
+  <rect x="1" y="1" width="438" height="182" rx="14" fill="none" stroke="#2B1826" stroke-width="1.5" />
+  <rect x="2.5" y="2.5" width="435" height="179" rx="13" fill="none" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="0.6" />
+
+  <text x="24" y="30" class="mono-font" font-size="11" fill="#8B949E">jrvrr/panel_tico</text>
+  <text x="400" y="30" text-anchor="end" class="mono-font" font-size="11" font-weight="700" fill="#FF8CDE">03</text>
+  <circle cx="412" cy="26" r="3" fill="#FF8CDE" class="dot-pulse" />
+
+  <text x="24" y="58" class="ui-font" font-size="17.5" font-weight="700" fill="#F0F6FC">Panel TICO</text>
+  <text x="24" y="84" class="ui-font" font-size="12.5" fill="#8B949E">Panel administrativo moderno para gestión de pacientes,</text>
+  <text x="24" y="103" class="ui-font" font-size="12.5" fill="#8B949E">especialistas, métricas y notificaciones en tiempo real.</text>
+
+  <rect x="24" y="124" width="392" height="1" fill="#2B1826" />
+
+  <rect x="24" y="140" width="56" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+  <text x="52" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">React</text>
+
+  <rect x="88" y="140" width="48" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+  <text x="112" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Vite</text>
+
+  <rect x="144" y="140" width="74" height="24" rx="6" fill="#0D1117" stroke="#FF8CDE" stroke-opacity="0.25" stroke-width="1" />
+  <text x="181" y="156" text-anchor="middle" class="mono-font" font-size="10.5" fill="#FF8CDE">Tailwind</text>
+
+  <text x="416" y="156" text-anchor="end" class="mono-font" font-size="10.5">
+    <tspan fill="#8B949E">Ver repositorio </tspan><tspan fill="#FF8CDE">↗</tspan>
+  </text>
+</svg>
